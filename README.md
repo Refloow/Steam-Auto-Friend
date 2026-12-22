@@ -152,6 +152,12 @@ Step 4 (install bot modules)
 Step 5 (run the bot)
 - Click start.bat file to run bot.
 
+> [!TIP]
+> **Want to run this bot 24/7 in the background without leaving a CMD window open?**
+> Use **[Refloow Process Manager](https://github.com/Refloow/Refloow-Process-Manager)** — our free, open-source, 100% local desktop supervisor for Windows, Linux, and macOS. It hides the console in your system tray, streams live colored logs, auto-restarts after Steam Tuesday maintenance with backoff recovery, refreshes stale sessions on a schedule, and staggers multi-account startups to prevent `RateLimitExceeded`.
+>
+> **Get it:** [Microsoft Store](https://apps.microsoft.com/detail/9NJHN3VLB4H2) · [Download & Overview](https://refloow.com/open-source-software/refloow-process-manager) · [Steam Bots 24/7 Setup Guide](https://refloow.com/open-source-software/guides/how-to-run-steam-bot-24-7-free-pc)
+
 If there is any questions feel free to ask me on: https://steamcommunity.com/id/MajokingGames/
 
 
